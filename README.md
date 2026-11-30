@@ -1,0 +1,1 @@
+An interactive, web-based cheminformatics platform for searching chemical compounds, exploring molecular properties, and visualizing 3D molecular structures using PubChem data and modern web technologies.
